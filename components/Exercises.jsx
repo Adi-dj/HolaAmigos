@@ -565,7 +565,7 @@ export function Reader({ pages, title, origin, young, onNext }) {
   const page = pages[p];
   return (
     <div className="card story-page pop" key={p}>
-      <div className="page-num">{p + 1} / {pages.length}</div>
+      <div className="page-num" dir="ltr">{p + 1} / {pages.length}</div>
       <div className="story-emoji">{page.e}</div>
       <div className="story-text" dir="ltr" lang="es">{page.es}</div>
       {showHe ? <div className="translation big">{page.he}</div>
